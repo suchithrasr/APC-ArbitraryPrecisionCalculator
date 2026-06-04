@@ -1,0 +1,6 @@
+apc
+a.out
+*.o
+.DS_Store
+*.swp
+.vscode/
